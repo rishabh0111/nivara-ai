@@ -6,9 +6,9 @@ Computed by a scheduled CI job holding the **Reporter token** (`analytics:read` 
 
 ## Provenance
 
-- Run: 2026-12-27T13:21:03Z
+- Run: 2026-12-28T16:42:54Z
 - Trace source: traffic/turns.jsonl (260 Turns)
-- Go-live Window: `2026-11-16T12:15:00.000Z` → `2026-12-27T13:21:03.000Z` (start is a committed constant — ADR-0002)
+- Go-live Window: `2026-11-16T12:15:00.000Z` → `2026-12-28T16:42:54.000Z` (start is a committed constant — ADR-0002)
 
 ## Three columns
 
